@@ -1,0 +1,69 @@
+{
+  "schema": "street-content/v1",
+  "streetId": "qingshi",
+  "contentVersion": "q2",
+  "approvalId": "APR-Q-C2",
+  "approvedBy": "青石桥街道办事处 · 值班负责人",
+  "approvedAt": "2026-12-03T14:00:00+08:00",
+  "changeNote": "相对 q1 仅更新 qs-notice-2 一张告示（门头维护完成与恢复柜台服务）；公告 qs-notice-1、全部电话与两个网点资料逐字不变。",
+  "announcements": [
+    {
+      "id": "qs-notice-1",
+      "title": "青石桥网点元旦值守安排",
+      "body": "2027 年元旦期间，青石桥主网点 1 月 1 日暂停柜台现场服务，1 月 2 日（周六）起按正常时段恢复。"
+    },
+    {
+      "id": "qs-notice-2",
+      "title": "青石桥路网点门头维护提示",
+      "body": "【q2 告示更新】青石桥路 9 号柜台门头维护已于 12 月 4 日完成，12 月 5 日起恢复柜台现场服务；青石桥南网点恢复原柜台时段。"
+    }
+  ],
+  "phones": [
+    {
+      "id": "qs-phone-1",
+      "label": "青石桥主网点咨询电话",
+      "number": "0571-8800-1103"
+    },
+    {
+      "id": "qs-phone-2",
+      "label": "青石桥南网点咨询电话",
+      "number": "0571-8800-1105"
+    }
+  ],
+  "outlets": [
+    {
+      "id": "qingshi",
+      "name": "青石桥维修网点",
+      "zone": "主城区",
+      "address": "青石桥路 9 号",
+      "phone": "0571-8800-1103",
+      "hours": "周一至周五 09:00–17:00",
+      "counter": "青石桥路 9 号柜台"
+    },
+    {
+      "id": "qingshi-south",
+      "name": "青石桥南维修网点",
+      "zone": "城南片区",
+      "address": "青石桥南路 18 号",
+      "phone": "0571-8800-1105",
+      "hours": "周一至周五 09:30–16:30",
+      "counter": "青石桥南路 18 号柜台"
+    }
+  ],
+  "config": {
+    "streetId": "qingshi",
+    "displayName": "青石桥街道",
+    "shortName": "青石桥",
+    "jurisdictionLabel": "青石桥街道辖区",
+    "publicServicePhone": "0571-8800-1103",
+    "qrBaseUrl": "https://catalog.example.gov.cn/streets/qingshi"
+  },
+  "package": {
+    "streetId": "qingshi",
+    "releaseId": "qingshi-r2",
+    "uiVersion": "1.0.0",
+    "specRevision": "spec-1",
+    "builtAt": "2026-12-10T20:50:01.993Z",
+    "scenarioAt": "2026-12-03T15:00:00+08:00"
+  }
+}

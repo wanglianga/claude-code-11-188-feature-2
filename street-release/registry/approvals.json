@@ -1,0 +1,96 @@
+{
+  "schema": "street-approvals/v1",
+  "description": "按街道发行的审批到达台账。审批只针对具体材料版次；任何街道发包只允许引用已到达且 approvedAt 不晚于发包时刻的审批。两个街道的审批互不阻塞。",
+  "approvals": [
+    {
+      "approvalId": "APR-UI-100",
+      "materialKind": "shared-ui",
+      "materialId": "query-ui",
+      "version": "1.0.0",
+      "title": "两街道共用查询界面 v1.0.0 首次批准（目录浏览 + 哈希深链 + 营业时间）",
+      "approver": "网点目录联合发布组（两街道共用界面）",
+      "arrivedAt": "2026-11-25T10:00:00+08:00"
+    },
+    {
+      "approvalId": "APR-SPEC-1",
+      "materialKind": "shared-spec",
+      "materialId": "hours-format",
+      "version": "spec-1",
+      "title": "共同发布的营业格式说明 v1 批准（工作日时段写法）",
+      "approver": "网点目录联合发布组",
+      "arrivedAt": "2026-11-25T10:05:00+08:00"
+    },
+    {
+      "approvalId": "APR-Q-CFG-1",
+      "materialKind": "street-config",
+      "streetId": "qingshi",
+      "version": "cfg-1",
+      "title": "青石桥街道配置（streetId=qingshi，权威配置）批准",
+      "approver": "青石桥街道办事处",
+      "arrivedAt": "2026-11-28T09:00:00+08:00"
+    },
+    {
+      "approvalId": "APR-Q-C1",
+      "materialKind": "street-content",
+      "streetId": "qingshi",
+      "version": "q1",
+      "title": "青石桥辖区公告/电话/网点资料 q1 首次批准",
+      "approver": "青石桥街道办事处 · 值班负责人",
+      "arrivedAt": "2026-11-28T09:30:00+08:00"
+    },
+    {
+      "approvalId": "APR-H-CFG-1",
+      "materialKind": "street-config",
+      "streetId": "hekou",
+      "version": "cfg-1",
+      "title": "河口街道配置（streetId=hekou，权威配置）批准",
+      "approver": "河口街道办事处",
+      "arrivedAt": "2026-11-29T09:00:00+08:00"
+    },
+    {
+      "approvalId": "APR-H-C1",
+      "materialKind": "street-content",
+      "streetId": "hekou",
+      "version": "h1",
+      "title": "河口辖区公告/电话/网点资料 h1 首次批准",
+      "approver": "河口街道办事处 · 值班负责人",
+      "arrivedAt": "2026-11-29T10:00:00+08:00"
+    },
+    {
+      "approvalId": "APR-Q-C2",
+      "materialKind": "street-content",
+      "streetId": "qingshi",
+      "version": "q2",
+      "title": "青石桥仅改一张告示：青石桥路 9 号门头维护提示更新（其余资料不变）",
+      "approver": "青石桥街道办事处 · 值班负责人",
+      "arrivedAt": "2026-12-03T14:00:00+08:00"
+    },
+    {
+      "approvalId": "APR-UI-110",
+      "materialKind": "shared-ui",
+      "materialId": "query-ui",
+      "version": "1.1.0",
+      "title": "公用查询界面更新 v1.1.0 批准：新增辖区片区筛选；审批到达时青石桥 q2 包已发出，无需等待本审批",
+      "approver": "网点目录联合发布组",
+      "arrivedAt": "2026-12-05T15:00:00+08:00"
+    },
+    {
+      "approvalId": "APR-SPEC-2",
+      "materialKind": "shared-spec",
+      "materialId": "hours-format",
+      "version": "spec-2",
+      "title": "共同发布的营业格式说明更新至 v2：新增周末时段写法与连接符口径",
+      "approver": "网点目录联合发布组",
+      "arrivedAt": "2026-12-08T10:00:00+08:00"
+    },
+    {
+      "approvalId": "APR-H-C2",
+      "materialKind": "street-content",
+      "streetId": "hekou",
+      "version": "h2",
+      "title": "河口仅改一张告示：河口码头网点冬季时段提示更新（其余资料不变）",
+      "approver": "河口街道办事处 · 值班负责人",
+      "arrivedAt": "2026-12-09T10:00:00+08:00"
+    }
+  ]
+}

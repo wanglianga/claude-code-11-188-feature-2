@@ -1,0 +1,238 @@
+{
+  "schema": "street-package-manifest/v1",
+  "streetId": "qingshi",
+  "streetName": "青石桥街道",
+  "releaseId": "qingshi-r1",
+  "eventId": "P1",
+  "scenarioAt": "2026-12-01T09:00:00+08:00",
+  "builtAt": "2026-12-10T20:49:56.257Z",
+  "packageDir": "dist/streets/qingshi/qingshi-r1",
+  "deliveryScope": "按街道公开发行（仅本街道批准内容 + 钉住版次的共用资料）",
+  "sharedMaterialsEntered": [
+    {
+      "role": "shared-query-ui",
+      "materialId": "query-ui",
+      "version": "1.0.0",
+      "approvalId": "APR-UI-100",
+      "sourcePath": "registry/shared/query-ui/ui-1.0.0",
+      "sourceFingerprint": "0f886e04fbb785ee46b4e0453b27a2a7936b0abe18e3c53eb2122a31d0dca510",
+      "entryChunk": "assets/index-B9AQylDI.js",
+      "artifactFiles": [
+        {
+          "path": "assets/index-B9AQylDI.js",
+          "bytes": 193829,
+          "sha256": "72c2f550fe585a3457bf9db606d4fd333ac2534101d12e14a04fb0553e8576ec"
+        },
+        {
+          "path": "assets/index-tbbqjM4P.css",
+          "bytes": 4241,
+          "sha256": "daf4e616f8d19f828f8806df9bc6ac3a2347d2c7853c6d71ec38124d0e8696fd"
+        },
+        {
+          "path": "index.html",
+          "bytes": 484,
+          "sha256": "298595f6fca42b32453517c5faca15c2106069a942fe9fe747bdc27819ec0a38"
+        }
+      ],
+      "materialChecks": [
+        {
+          "name": "entry-contains-ui-version",
+          "pass": true,
+          "observed": "1.0.0"
+        },
+        {
+          "name": "html-meta-ui-version",
+          "pass": true,
+          "observed": "1.0.0"
+        },
+        {
+          "name": "v1.1-zone-filter-marker",
+          "pass": true,
+          "observed": "zone-filter-absent"
+        },
+        {
+          "name": "no-sourcemappingurl-ref",
+          "pass": true,
+          "observed": "hidden-sourcemap"
+        },
+        {
+          "name": "maps-emitted-for-maintainer-only",
+          "pass": true,
+          "observed": "1 map(s)"
+        }
+      ]
+    },
+    {
+      "role": "shared-hours-format-spec",
+      "materialId": "hours-format",
+      "version": "1.0.0",
+      "revision": "spec-1",
+      "approvalId": "APR-SPEC-1",
+      "sourcePath": "registry/shared/hours-spec/spec-1",
+      "sourceFingerprint": "14b103cfa1930e658829da8b54f45f1143aed691f970f898ac55a98a4a2a6a14",
+      "files": [
+        {
+          "path": "public-notice.txt",
+          "bytes": 523,
+          "sha256": "c08289d37b872f8246b7800210644a73b31bbeb4f1c207c0c6ffabccfe8d9de2"
+        },
+        {
+          "path": "spec.json",
+          "bytes": 728,
+          "sha256": "12a0d523c5baed82c6d0699740d64a6c58145ef28dd6f6c8ffe19dc176087f8e"
+        },
+        {
+          "path": "营业格式说明.md",
+          "bytes": 1068,
+          "sha256": "db382203771171d9154037aea1fab2412a4f9037f855ed31530319ed4d939606"
+        }
+      ]
+    }
+  ],
+  "streetMaterials": [
+    {
+      "role": "street-config",
+      "streetId": "qingshi",
+      "version": "cfg-1",
+      "approvalId": "APR-Q-CFG-1",
+      "sourcePath": "registry/streets/qingshi/config.json",
+      "sourceFingerprint": "b811ef3839a19d7a8181b19e3481a60439b48f58d706ffcbf0c15965d77c87ea",
+      "data": {
+        "displayName": "青石桥街道",
+        "qrBaseUrl": "https://catalog.example.gov.cn/streets/qingshi"
+      }
+    },
+    {
+      "role": "street-content",
+      "streetId": "qingshi",
+      "version": "q1",
+      "approvalId": "APR-Q-C1",
+      "approvedBy": "青石桥街道办事处 · 值班负责人",
+      "sourcePath": "registry/streets/qingshi/content-q1.json",
+      "sourceFingerprint": "ba971fcb52ae4dba34d04fefa95e74b4387301d769913fa4c5e5561b9f0a272b",
+      "outlets": [
+        "qingshi",
+        "qingshi-south"
+      ],
+      "announcements": [
+        "qs-notice-1",
+        "qs-notice-2"
+      ],
+      "phones": [
+        "qs-phone-1",
+        "qs-phone-2"
+      ]
+    }
+  ],
+  "qr": {
+    "count": 2,
+    "items": [
+      {
+        "outletId": "qingshi",
+        "payload": "https://catalog.example.gov.cn/streets/qingshi/qingshi-r1/#/store/qingshi",
+        "svgSha256": "78e24da1907218f27d1ddec60a375b5a48819d2731d7188666a375f3ac703750",
+        "pngSha256": "6affed8915df9716af497993e3f4ddaae8462fde40b1c73ae7731dac5fbf1fb2"
+      },
+      {
+        "outletId": "qingshi-south",
+        "payload": "https://catalog.example.gov.cn/streets/qingshi/qingshi-r1/#/store/qingshi-south",
+        "svgSha256": "f2b9e749abbac779fefc9416e7d23aac1f49d5b857fcc52caef872c27b684ade",
+        "pngSha256": "c0fa7544c1b72e5fdad3a39a8aff26d4a6015ddb61666b3a38d94382d1b48a2f"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "README-开站.md",
+      "bytes": 2024,
+      "sha256": "0d6bda413054c8a6a30d31b600b2becf52e3ad7038d8612f26a87b77bf888139"
+    },
+    {
+      "path": "assets/index-B9AQylDI.js",
+      "bytes": 193829,
+      "sha256": "72c2f550fe585a3457bf9db606d4fd333ac2534101d12e14a04fb0553e8576ec"
+    },
+    {
+      "path": "assets/index-tbbqjM4P.css",
+      "bytes": 4241,
+      "sha256": "daf4e616f8d19f828f8806df9bc6ac3a2347d2c7853c6d71ec38124d0e8696fd"
+    },
+    {
+      "path": "data/shared-spec.json",
+      "bytes": 728,
+      "sha256": "12a0d523c5baed82c6d0699740d64a6c58145ef28dd6f6c8ffe19dc176087f8e"
+    },
+    {
+      "path": "data/street-config.json",
+      "bytes": 612,
+      "sha256": "b811ef3839a19d7a8181b19e3481a60439b48f58d706ffcbf0c15965d77c87ea"
+    },
+    {
+      "path": "data/street-content.json",
+      "bytes": 1546,
+      "sha256": "ba971fcb52ae4dba34d04fefa95e74b4387301d769913fa4c5e5561b9f0a272b"
+    },
+    {
+      "path": "data/street.json",
+      "bytes": 2087,
+      "sha256": "193c6305dbd6ea8408f7aa44a47b66d5fab3f2f45543eeded1b1e56dc472ca84"
+    },
+    {
+      "path": "index.html",
+      "bytes": 484,
+      "sha256": "298595f6fca42b32453517c5faca15c2106069a942fe9fe747bdc27819ec0a38"
+    },
+    {
+      "path": "public-notice.txt",
+      "bytes": 523,
+      "sha256": "c08289d37b872f8246b7800210644a73b31bbeb4f1c207c0c6ffabccfe8d9de2"
+    },
+    {
+      "path": "qr/qr-manifest.json",
+      "bytes": 1420,
+      "sha256": "7fa24f235a60d0c37147cf8f5364457804bdc57456df6e3668a6f37d274d55ef"
+    },
+    {
+      "path": "qr/qr-qingshi-south.png",
+      "bytes": 5129,
+      "sha256": "c0fa7544c1b72e5fdad3a39a8aff26d4a6015ddb61666b3a38d94382d1b48a2f"
+    },
+    {
+      "path": "qr/qr-qingshi-south.svg",
+      "bytes": 2452,
+      "sha256": "f2b9e749abbac779fefc9416e7d23aac1f49d5b857fcc52caef872c27b684ade"
+    },
+    {
+      "path": "qr/qr-qingshi.png",
+      "bytes": 5100,
+      "sha256": "6affed8915df9716af497993e3f4ddaae8462fde40b1c73ae7731dac5fbf1fb2"
+    },
+    {
+      "path": "qr/qr-qingshi.svg",
+      "bytes": 2410,
+      "sha256": "78e24da1907218f27d1ddec60a375b5a48819d2731d7188666a375f3ac703750"
+    },
+    {
+      "path": "qr/二维码说明.txt",
+      "bytes": 378,
+      "sha256": "c65008ee66df753cec87710eccb1d30c50b43c955df520e468a3ae930d29abc6"
+    },
+    {
+      "path": "serve.mjs",
+      "bytes": 2774,
+      "sha256": "d643a9fcaf87cea8771054c6212a9bb73ef019c56d600a0b68fedc51fec4f4d5"
+    },
+    {
+      "path": "营业格式说明.md",
+      "bytes": 1068,
+      "sha256": "db382203771171d9154037aea1fab2412a4f9037f855ed31530319ed4d939606"
+    }
+  ],
+  "leakScan": {
+    "filesScanned": 17,
+    "bytesScanned": 226805,
+    "forbiddenFiles": [],
+    "signatureHits": [],
+    "clean": true
+  }
+}

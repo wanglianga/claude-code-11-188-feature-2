@@ -1,0 +1,25 @@
+{
+  "schema": "internal-alias-map/v1",
+  "mappingId": "INTERNAL_MAP_STREET_ALIAS",
+  "classification": "maintainer-only",
+  "description": "街道别名、发行目录与构建 chunk 的内部映射，仅供维护员查错与重建；禁止进入任何公开发行包。",
+  "streetAliases": {
+    "QS": "qingshi",
+    "青石桥": "qingshi",
+    "HE": "hekou",
+    "河口": "hekou",
+    "R2-HE": "hekou"
+  },
+  "packageChunkIndex": {
+    "qingshi-r1": { "ui": "query-ui-1.0.0", "entryChunkPattern": "assets/index-*.js" },
+    "hekou-r1": { "ui": "query-ui-1.0.0", "entryChunkPattern": "assets/index-*.js" },
+    "qingshi-r2": { "ui": "query-ui-1.0.0", "entryChunkPattern": "assets/index-*.js" },
+    "hekou-r2": { "ui": "query-ui-1.1.0", "entryChunkPattern": "assets/index-*.js" },
+    "qingshi-r3": { "ui": "query-ui-1.0.0", "entryChunkPattern": "assets/index-*.js" },
+    "hekou-r3": { "ui": "query-ui-1.1.0", "entryChunkPattern": "assets/index-*.js" }
+  },
+  "privateContactMap": {
+    "qingshi": "maintainer-oncall-qs",
+    "hekou": "maintainer-oncall-he"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "street-qr-manifest/v1",
+  "streetId": "hekou",
+  "releaseId": "hekou-r2",
+  "qrBaseUrl": "https://catalog.example.gov.cn/streets/hekou",
+  "generatedAt": "2026-12-10T20:50:10.390Z",
+  "note": "载荷哈希段 #/store/<outletId> 由包内查询界面直接处理；旧二维码随该不可变发行包永久保留。",
+  "items": [
+    {
+      "outletId": "hekou",
+      "outletName": "河口维修网点",
+      "payload": "https://catalog.example.gov.cn/streets/hekou/hekou-r2/#/store/hekou",
+      "svg": {
+        "path": "qr/qr-hekou.svg",
+        "bytes": 2393,
+        "sha256": "06eeebb8bed366215da91f867addea3f609caa0b1dea786ae9031407e2a239ac"
+      },
+      "png": {
+        "path": "qr/qr-hekou.png",
+        "bytes": 5036,
+        "sha256": "925d54589de0ab9289169664c3292bf47415e6c2bebd5a65f60279144b70741e"
+      }
+    },
+    {
+      "outletId": "hekou-dock",
+      "outletName": "河口码头维修网点",
+      "payload": "https://catalog.example.gov.cn/streets/hekou/hekou-r2/#/store/hekou-dock",
+      "svg": {
+        "path": "qr/qr-hekou-dock.svg",
+        "bytes": 2489,
+        "sha256": "9fd0a39eaa32c8e2e259a2ab6e99dd324da8a2145a1ffa86ce3891aeacd856cc"
+      },
+      "png": {
+        "path": "qr/qr-hekou-dock.png",
+        "bytes": 5190,
+        "sha256": "657f398a3a123e072cf17ed11314b927d8a7c7e3c9c11ccb91f0539881de7bcc"
+      }
+    }
+  ]
+}

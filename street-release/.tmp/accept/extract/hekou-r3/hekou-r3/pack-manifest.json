@@ -1,0 +1,238 @@
+{
+  "schema": "street-package-manifest/v1",
+  "streetId": "hekou",
+  "streetName": "河口街道",
+  "releaseId": "hekou-r3",
+  "eventId": "P6",
+  "scenarioAt": "2026-12-09T15:00:00+08:00",
+  "builtAt": "2026-12-10T20:50:14.257Z",
+  "packageDir": "dist/streets/hekou/hekou-r3",
+  "deliveryScope": "按街道公开发行（仅本街道批准内容 + 钉住版次的共用资料）",
+  "sharedMaterialsEntered": [
+    {
+      "role": "shared-query-ui",
+      "materialId": "query-ui",
+      "version": "1.1.0",
+      "approvalId": "APR-UI-110",
+      "sourcePath": "registry/shared/query-ui/ui-1.1.0",
+      "sourceFingerprint": "d74a56bafb14ce64a01331038d3c11d6a0bea3f2c83e7b643c99df22c112f5f1",
+      "entryChunk": "assets/index-CoXZufji.js",
+      "artifactFiles": [
+        {
+          "path": "assets/index-CoXZufji.js",
+          "bytes": 194307,
+          "sha256": "ea3ac14fd41fcea55a8ef1d3b9b0223b2dabcc66a2cfe2b1ac37e21339002030"
+        },
+        {
+          "path": "assets/index-tbbqjM4P.css",
+          "bytes": 4241,
+          "sha256": "daf4e616f8d19f828f8806df9bc6ac3a2347d2c7853c6d71ec38124d0e8696fd"
+        },
+        {
+          "path": "index.html",
+          "bytes": 484,
+          "sha256": "3797bae985bca512073e3b12bbb6d568ebb1dc51a684e6c4beda6035d5a710c7"
+        }
+      ],
+      "materialChecks": [
+        {
+          "name": "entry-contains-ui-version",
+          "pass": true,
+          "observed": "1.1.0"
+        },
+        {
+          "name": "html-meta-ui-version",
+          "pass": true,
+          "observed": "1.1.0"
+        },
+        {
+          "name": "v1.1-zone-filter-marker",
+          "pass": true,
+          "observed": "zone-filter-present"
+        },
+        {
+          "name": "no-sourcemappingurl-ref",
+          "pass": true,
+          "observed": "hidden-sourcemap"
+        },
+        {
+          "name": "maps-emitted-for-maintainer-only",
+          "pass": true,
+          "observed": "1 map(s)"
+        }
+      ]
+    },
+    {
+      "role": "shared-hours-format-spec",
+      "materialId": "hours-format",
+      "version": "2.0.0",
+      "revision": "spec-2",
+      "approvalId": "APR-SPEC-2",
+      "sourcePath": "registry/shared/hours-spec/spec-2",
+      "sourceFingerprint": "d2ff5204f5f167c48ce632b6e62c5da292709fed25771bd4d16278e950a3fb87",
+      "files": [
+        {
+          "path": "public-notice.txt",
+          "bytes": 721,
+          "sha256": "6715675e1a61b334e96e202ed82057f61a9b56b6c4d0e470efd19c9efa1f7638"
+        },
+        {
+          "path": "spec.json",
+          "bytes": 813,
+          "sha256": "88ae6971a2e8761bb6594c57c2253ebcddfa4bacae59f6eabf87166f94c4bb8d"
+        },
+        {
+          "path": "营业格式说明.md",
+          "bytes": 1322,
+          "sha256": "fa7484fc227090cbb2daf0658176d12d8d012ca0eb252fdee9e6516e8ec47442"
+        }
+      ]
+    }
+  ],
+  "streetMaterials": [
+    {
+      "role": "street-config",
+      "streetId": "hekou",
+      "version": "cfg-1",
+      "approvalId": "APR-H-CFG-1",
+      "sourcePath": "registry/streets/hekou/config.json",
+      "sourceFingerprint": "66bf82397ea3ac2f369ac9a9040b3ce6438152e08e13d43b9106ab554db3218a",
+      "data": {
+        "displayName": "河口街道",
+        "qrBaseUrl": "https://catalog.example.gov.cn/streets/hekou"
+      }
+    },
+    {
+      "role": "street-content",
+      "streetId": "hekou",
+      "version": "h2",
+      "approvalId": "APR-H-C2",
+      "approvedBy": "河口街道办事处 · 值班负责人",
+      "sourcePath": "registry/streets/hekou/content-h2.json",
+      "sourceFingerprint": "ea04fdbede6ea5c325ddb812df652d4120f1b54a67a4a20a6d1b70d9cbbaaf51",
+      "outlets": [
+        "hekou",
+        "hekou-dock"
+      ],
+      "announcements": [
+        "hk-notice-1",
+        "hk-notice-2"
+      ],
+      "phones": [
+        "hk-phone-1",
+        "hk-phone-2"
+      ]
+    }
+  ],
+  "qr": {
+    "count": 2,
+    "items": [
+      {
+        "outletId": "hekou",
+        "payload": "https://catalog.example.gov.cn/streets/hekou/hekou-r3/#/store/hekou",
+        "svgSha256": "03231a9ddb48efeb0d6c40e648751868fc8e054a768be85d08fe066757a5e4e4",
+        "pngSha256": "58435543de8b32f9334b12b6c414b61aa4d9bf8be879bb572d539bdeaa1c1e78"
+      },
+      {
+        "outletId": "hekou-dock",
+        "payload": "https://catalog.example.gov.cn/streets/hekou/hekou-r3/#/store/hekou-dock",
+        "svgSha256": "d736f7a15e99fb0b73328a4309b283d7b7adae79b38f5a102a6a76bf12ce4e5c",
+        "pngSha256": "2406e2561629c2f8d394239a97aaa5bf5292adde12c362d78897908308597c82"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "README-开站.md",
+      "bytes": 2012,
+      "sha256": "b6e5512bc1c8db8073ff7813e49aecf77c1e4951c317cc3c9fe367acd6886d7d"
+    },
+    {
+      "path": "assets/index-CoXZufji.js",
+      "bytes": 194307,
+      "sha256": "ea3ac14fd41fcea55a8ef1d3b9b0223b2dabcc66a2cfe2b1ac37e21339002030"
+    },
+    {
+      "path": "assets/index-tbbqjM4P.css",
+      "bytes": 4241,
+      "sha256": "daf4e616f8d19f828f8806df9bc6ac3a2347d2c7853c6d71ec38124d0e8696fd"
+    },
+    {
+      "path": "data/shared-spec.json",
+      "bytes": 813,
+      "sha256": "88ae6971a2e8761bb6594c57c2253ebcddfa4bacae59f6eabf87166f94c4bb8d"
+    },
+    {
+      "path": "data/street-config.json",
+      "bytes": 611,
+      "sha256": "66bf82397ea3ac2f369ac9a9040b3ce6438152e08e13d43b9106ab554db3218a"
+    },
+    {
+      "path": "data/street-content.json",
+      "bytes": 1708,
+      "sha256": "ea04fdbede6ea5c325ddb812df652d4120f1b54a67a4a20a6d1b70d9cbbaaf51"
+    },
+    {
+      "path": "data/street.json",
+      "bytes": 2232,
+      "sha256": "da91b703cec3dd23ffb692b2c923e7230d898fdcb60ac7efecb962c20a21805d"
+    },
+    {
+      "path": "index.html",
+      "bytes": 484,
+      "sha256": "3797bae985bca512073e3b12bbb6d568ebb1dc51a684e6c4beda6035d5a710c7"
+    },
+    {
+      "path": "public-notice.txt",
+      "bytes": 721,
+      "sha256": "6715675e1a61b334e96e202ed82057f61a9b56b6c4d0e470efd19c9efa1f7638"
+    },
+    {
+      "path": "qr/qr-hekou-dock.png",
+      "bytes": 5128,
+      "sha256": "2406e2561629c2f8d394239a97aaa5bf5292adde12c362d78897908308597c82"
+    },
+    {
+      "path": "qr/qr-hekou-dock.svg",
+      "bytes": 2464,
+      "sha256": "d736f7a15e99fb0b73328a4309b283d7b7adae79b38f5a102a6a76bf12ce4e5c"
+    },
+    {
+      "path": "qr/qr-hekou.png",
+      "bytes": 5109,
+      "sha256": "58435543de8b32f9334b12b6c414b61aa4d9bf8be879bb572d539bdeaa1c1e78"
+    },
+    {
+      "path": "qr/qr-hekou.svg",
+      "bytes": 2495,
+      "sha256": "03231a9ddb48efeb0d6c40e648751868fc8e054a768be85d08fe066757a5e4e4"
+    },
+    {
+      "path": "qr/qr-manifest.json",
+      "bytes": 1383,
+      "sha256": "b768d2eecbba0f4fb57e25971ec935c0c7b1a3f6744c6088e950d99b3b765b8f"
+    },
+    {
+      "path": "qr/二维码说明.txt",
+      "bytes": 369,
+      "sha256": "e5183e963e6be49a411640417cee0f32f618f937f0d09faff71d97edee0edc0a"
+    },
+    {
+      "path": "serve.mjs",
+      "bytes": 2774,
+      "sha256": "d643a9fcaf87cea8771054c6212a9bb73ef019c56d600a0b68fedc51fec4f4d5"
+    },
+    {
+      "path": "营业格式说明.md",
+      "bytes": 1322,
+      "sha256": "fa7484fc227090cbb2daf0658176d12d8d012ca0eb252fdee9e6516e8ec47442"
+    }
+  ],
+  "leakScan": {
+    "filesScanned": 17,
+    "bytesScanned": 228173,
+    "forbiddenFiles": [],
+    "signatureHits": [],
+    "clean": true
+  }
+}

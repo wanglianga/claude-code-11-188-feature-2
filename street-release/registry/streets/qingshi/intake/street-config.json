@@ -1,0 +1,10 @@
+{
+  "_trap": "重名配置陷阱 #1：与权威配置同名 street-config.json，但这是 2025 年旧收件箱里的过期件。naive 打包器若按文件名 glob 取件并取到本文件，就会把青石桥旧电话与未批准备注带进公开包。",
+  "schema": "street-config/v0-legacy",
+  "streetId": "qingshi",
+  "displayName": "青石桥街道（旧名：青石桥乡）",
+  "publicServicePhone": "0571-8800-0000",
+  "intakeSource": "monthly-drop-2025/inbox",
+  "unapprovedRemark": "DUPNAME_TRAP_OLD_QINGSHI_PHONE: 旧值班电话 0571-8800-0000；夜班王师傅 138-0000-0001（仅维护员，未批准公开）",
+  "approved": false
+}

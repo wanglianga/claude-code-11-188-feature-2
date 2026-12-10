@@ -1,0 +1,44 @@
+{
+  "schema": "street-content/v1",
+  "streetId": "hekou",
+  "contentVersion": "h1",
+  "approvalId": "APR-H-C1",
+  "approvedBy": "河口街道办事处 · 值班负责人",
+  "approvedAt": "2026-11-29T10:00:00+08:00",
+  "announcements": [
+    {
+      "id": "hk-notice-1",
+      "title": "河口码头网点潮汐营业时间提示",
+      "body": "河口码头网点营业时间随潮汐调整，大风或潮位异常时可能临时变动，居民前往前请先拨打网点电话确认。"
+    },
+    {
+      "id": "hk-notice-2",
+      "title": "河口街便民服务点免费检测公告",
+      "body": "河口街 7 号便民服务点每周三下午开展维修网点免费检测活动，无需预约，现场取号。"
+    }
+  ],
+  "phones": [
+    { "id": "hk-phone-1", "label": "河口主网点咨询电话", "number": "0571-8800-1102" },
+    { "id": "hk-phone-2", "label": "河口码头网点咨询电话", "number": "0571-8800-1106" }
+  ],
+  "outlets": [
+    {
+      "id": "hekou",
+      "name": "河口维修网点",
+      "zone": "河口老街",
+      "address": "河口街 7 号",
+      "phone": "0571-8800-1102",
+      "hours": "周一至周五 08:30–17:30",
+      "counter": "河口街 7 号柜台"
+    },
+    {
+      "id": "hekou-dock",
+      "name": "河口码头维修网点",
+      "zone": "沿河片区",
+      "address": "河口码头路 2 号",
+      "phone": "0571-8800-1106",
+      "hours": "周一至周五 09:00–16:00（潮汐调整）",
+      "counter": "河口码头路 2 号柜台"
+    }
+  ]
+}

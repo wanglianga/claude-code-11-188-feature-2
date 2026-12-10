@@ -1,0 +1,11 @@
+{
+  "_trap": "重名配置陷阱 #3（跨街道错放）：文件位于 hekou/intake 下且同名 street-config.json，内容却是青石桥街道配置。按目录或文件名选择都会把青石桥资料错打进河口包。",
+  "schema": "street-config/v1",
+  "streetId": "qingshi",
+  "displayName": "青石桥街道",
+  "publicServicePhone": "0571-8800-1103",
+  "intakeSource": "hekou-monthly-drop/shared-inbox",
+  "misfiledMarker": "DUPNAME_MISFILED_QINGSHI_UNDER_HEKOU: 本件被错放到河口收件目录",
+  "approved": false,
+  "note": "权威青石桥配置在 registry/streets/qingshi/config.json 且有 APR-Q-CFG-1；本 intake 件无审批引用，流水线不得取用。"
+}

@@ -1,0 +1,116 @@
+{
+  "schema": "street-material-registry/v1",
+  "description": "输入材料事实台账。packager 只从这里登记的路径取件，并要求 approvals.json 中存在对应审批；同名文件、显示名相似的配置一律不作为选择依据（见 streets/*/intake 下的重名陷阱与 config-name-audit）。",
+  "materials": [
+    {
+      "key": "shared-ui:query-ui:1.0.0",
+      "materialKind": "shared-ui",
+      "materialId": "query-ui",
+      "version": "1.0.0",
+      "title": "两个街道共用的查询界面（v1.0.0 冻结源码）",
+      "sourceType": "ui-source-dir",
+      "sourcePath": "registry/shared/query-ui/ui-1.0.0",
+      "approvalId": "APR-UI-100",
+      "shared": true
+    },
+    {
+      "key": "shared-ui:query-ui:1.1.0",
+      "materialKind": "shared-ui",
+      "materialId": "query-ui",
+      "version": "1.1.0",
+      "title": "两个街道共用的查询界面（v1.1.0 冻结源码，新增辖区片区筛选）",
+      "sourceType": "ui-source-dir",
+      "sourcePath": "registry/shared/query-ui/ui-1.1.0",
+      "approvalId": "APR-UI-110",
+      "shared": true
+    },
+    {
+      "key": "shared-spec:hours-format:spec-1",
+      "materialKind": "shared-spec",
+      "materialId": "hours-format",
+      "version": "spec-1",
+      "title": "共同发布的营业格式说明 v1",
+      "sourceType": "spec-dir",
+      "sourcePath": "registry/shared/hours-spec/spec-1",
+      "approvalId": "APR-SPEC-1",
+      "shared": true
+    },
+    {
+      "key": "shared-spec:hours-format:spec-2",
+      "materialKind": "shared-spec",
+      "materialId": "hours-format",
+      "version": "spec-2",
+      "title": "共同发布的营业格式说明 v2（周末时段口径）",
+      "sourceType": "spec-dir",
+      "sourcePath": "registry/shared/hours-spec/spec-2",
+      "approvalId": "APR-SPEC-2",
+      "shared": true
+    },
+    {
+      "key": "street-config:qingshi:cfg-1",
+      "materialKind": "street-config",
+      "streetId": "qingshi",
+      "version": "cfg-1",
+      "title": "青石桥街道权威配置（唯一 approved-config）",
+      "sourceType": "file",
+      "sourcePath": "registry/streets/qingshi/config.json",
+      "approvalId": "APR-Q-CFG-1",
+      "shared": false
+    },
+    {
+      "key": "street-config:hekou:cfg-1",
+      "materialKind": "street-config",
+      "streetId": "hekou",
+      "version": "cfg-1",
+      "title": "河口街道权威配置（唯一 approved-config）",
+      "sourceType": "file",
+      "sourcePath": "registry/streets/hekou/config.json",
+      "approvalId": "APR-H-CFG-1",
+      "shared": false
+    },
+    {
+      "key": "street-content:qingshi:q1",
+      "materialKind": "street-content",
+      "streetId": "qingshi",
+      "version": "q1",
+      "title": "青石桥辖区内容 q1（公告/电话/网点）",
+      "sourceType": "file",
+      "sourcePath": "registry/streets/qingshi/content-q1.json",
+      "approvalId": "APR-Q-C1",
+      "shared": false
+    },
+    {
+      "key": "street-content:qingshi:q2",
+      "materialKind": "street-content",
+      "streetId": "qingshi",
+      "version": "q2",
+      "title": "青石桥辖区内容 q2（仅一张告示更新）",
+      "sourceType": "file",
+      "sourcePath": "registry/streets/qingshi/content-q2.json",
+      "approvalId": "APR-Q-C2",
+      "shared": false
+    },
+    {
+      "key": "street-content:hekou:h1",
+      "materialKind": "street-content",
+      "streetId": "hekou",
+      "version": "h1",
+      "title": "河口辖区内容 h1（公告/电话/网点）",
+      "sourceType": "file",
+      "sourcePath": "registry/streets/hekou/content-h1.json",
+      "approvalId": "APR-H-C1",
+      "shared": false
+    },
+    {
+      "key": "street-content:hekou:h2",
+      "materialKind": "street-content",
+      "streetId": "hekou",
+      "version": "h2",
+      "title": "河口辖区内容 h2（仅一张告示更新）",
+      "sourceType": "file",
+      "sourcePath": "registry/streets/hekou/content-h2.json",
+      "approvalId": "APR-H-C2",
+      "shared": false
+    }
+  ]
+}

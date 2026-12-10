@@ -1,0 +1,556 @@
+{
+  "schema": "street-acceptance-report/v1",
+  "verdict": "STREET_ACCEPTANCE_PASS",
+  "startedAt": "2026-12-10T20:50:17.779Z",
+  "finishedAt": "2026-12-10T20:50:49.544Z",
+  "environment": {
+    "node": "v22.14.0",
+    "platform": "linux",
+    "browserExecutable": "/home/node/.cache/ms-playwright/chromium_headless_shell-1148/chrome-linux/headless_shell",
+    "browserVersion": "131.0.6778.33",
+    "playwright": "1.65.1",
+    "python": "/opt/python-3.12/bin/python3"
+  },
+  "counters": {
+    "packageEvents": 6,
+    "packageAssemblies": 6,
+    "packageByteGateChecks": 6,
+    "packageBrowserAcceptanceChecks": 6,
+    "materialVersionsPrepared": 10,
+    "pinUsages": 24,
+    "freshPrepareSlots": 10,
+    "cacheReuseSlots": 14,
+    "shared": {
+      "materialVersions": 4,
+      "prepareActions": {
+        "shared-ui": 2,
+        "shared-spec": 2
+      },
+      "materialRechecks": 4,
+      "note": "每个共同材料版次准备时执行一次材料级重核（UI 真实构建+字节版次断言；说明结构/审批/文本校验）；同版次跨包复用指纹产物，不重复准备。"
+    },
+    "street": {
+      "materialVersions": 6,
+      "prepareActions": {
+        "street-config": 2,
+        "street-content": 4
+      },
+      "materialRechecks": 6,
+      "note": "两街道权威配置各 1 版 + 各 2 个内容版次；每版准备时做结构/身份/审批校验。"
+    }
+  },
+  "checks": [
+    {
+      "id": "A-qingshi-r1-sums",
+      "name": "[字节] qingshi-r1 SHA256SUMS 逐文件核对",
+      "status": "PASS",
+      "ms": 321,
+      "detail": "18 项 SHA-256 全过；manifest 17 文件记录一致",
+      "observed": {
+        "checked": 18,
+        "bytes": 235722
+      }
+    },
+    {
+      "id": "A-hekou-r1-sums",
+      "name": "[字节] hekou-r1 SHA256SUMS 逐文件核对",
+      "status": "PASS",
+      "ms": 277,
+      "detail": "18 项 SHA-256 全过；manifest 17 文件记录一致",
+      "observed": {
+        "checked": 18,
+        "bytes": 235368
+      }
+    },
+    {
+      "id": "A-qingshi-r2-sums",
+      "name": "[字节] qingshi-r2 SHA256SUMS 逐文件核对",
+      "status": "PASS",
+      "ms": 345,
+      "detail": "18 项 SHA-256 全过；manifest 17 文件记录一致",
+      "observed": {
+        "checked": 18,
+        "bytes": 236061
+      }
+    },
+    {
+      "id": "A-hekou-r2-sums",
+      "name": "[字节] hekou-r2 SHA256SUMS 逐文件核对",
+      "status": "PASS",
+      "ms": 303,
+      "detail": "18 项 SHA-256 全过；manifest 17 文件记录一致",
+      "observed": {
+        "checked": 18,
+        "bytes": 236026
+      }
+    },
+    {
+      "id": "A-qingshi-r3-sums",
+      "name": "[字节] qingshi-r3 SHA256SUMS 逐文件核对",
+      "status": "PASS",
+      "ms": 269,
+      "detail": "18 项 SHA-256 全过；manifest 17 文件记录一致",
+      "observed": {
+        "checked": 18,
+        "bytes": 236568
+      }
+    },
+    {
+      "id": "A-hekou-r3-sums",
+      "name": "[字节] hekou-r3 SHA256SUMS 逐文件核对",
+      "status": "PASS",
+      "ms": 265,
+      "detail": "18 项 SHA-256 全过；manifest 17 文件记录一致",
+      "observed": {
+        "checked": 18,
+        "bytes": 237021
+      }
+    },
+    {
+      "id": "B-qingshi-r1-archive-restore",
+      "name": "[还原] qingshi-r1 tar.gz 哈希 + 空目录解包逐文件比对",
+      "status": "PASS",
+      "ms": 809,
+      "detail": "归档 74423 B；解包到全新空目录，19 文件 SHA-256 全部一致",
+      "observed": {
+        "files": 19,
+        "archiveBytes": 74423
+      }
+    },
+    {
+      "id": "B-hekou-r1-archive-restore",
+      "name": "[还原] hekou-r1 tar.gz 哈希 + 空目录解包逐文件比对",
+      "status": "PASS",
+      "ms": 830,
+      "detail": "归档 74484 B；解包到全新空目录，19 文件 SHA-256 全部一致",
+      "observed": {
+        "files": 19,
+        "archiveBytes": 74484
+      }
+    },
+    {
+      "id": "B-qingshi-r2-archive-restore",
+      "name": "[还原] qingshi-r2 tar.gz 哈希 + 空目录解包逐文件比对",
+      "status": "PASS",
+      "ms": 723,
+      "detail": "归档 74639 B；解包到全新空目录，19 文件 SHA-256 全部一致",
+      "observed": {
+        "files": 19,
+        "archiveBytes": 74639
+      }
+    },
+    {
+      "id": "B-hekou-r2-archive-restore",
+      "name": "[还原] hekou-r2 tar.gz 哈希 + 空目录解包逐文件比对",
+      "status": "PASS",
+      "ms": 619,
+      "detail": "归档 74734 B；解包到全新空目录，19 文件 SHA-256 全部一致",
+      "observed": {
+        "files": 19,
+        "archiveBytes": 74734
+      }
+    },
+    {
+      "id": "B-qingshi-r3-archive-restore",
+      "name": "[还原] qingshi-r3 tar.gz 哈希 + 空目录解包逐文件比对",
+      "status": "PASS",
+      "ms": 573,
+      "detail": "归档 74500 B；解包到全新空目录，19 文件 SHA-256 全部一致",
+      "observed": {
+        "files": 19,
+        "archiveBytes": 74500
+      }
+    },
+    {
+      "id": "B-hekou-r3-archive-restore",
+      "name": "[还原] hekou-r3 tar.gz 哈希 + 空目录解包逐文件比对",
+      "status": "PASS",
+      "ms": 573,
+      "detail": "归档 75147 B；解包到全新空目录，19 文件 SHA-256 全部一致",
+      "observed": {
+        "files": 19,
+        "archiveBytes": 75147
+      }
+    },
+    {
+      "id": "C-shared-ui-byte-identity",
+      "name": "[共用字节] 同 UI 版次入口 chunk 各包一致且等于构建产物",
+      "status": "PASS",
+      "ms": 90,
+      "detail": "UI 1.0.0 同字节进入 4 包、UI 1.1.0 同字节进入 2 包；均与 build 产物一致",
+      "observed": {
+        "1.0.0": "72c2f550fe585a34",
+        "1.1.0": "ea3ac14fd41fcea5"
+      }
+    },
+    {
+      "id": "C-spec-pin-groups",
+      "name": "[共用字节] spec 版次分组（H-r2 仍 spec-1；Q-r3/H-r3 为 spec-2）",
+      "status": "PASS",
+      "ms": 31,
+      "detail": "spec-1 进入 P1-P4；spec-2 进入 P5-P6；共同说明更新后 hekou-r2 旧包仍为 spec-1",
+      "observed": {
+        "qingshi-r1": "spec-1",
+        "hekou-r1": "spec-1",
+        "qingshi-r2": "spec-1",
+        "hekou-r2": "spec-1",
+        "qingshi-r3": "spec-2",
+        "hekou-r3": "spec-2"
+      }
+    },
+    {
+      "id": "C-qr3-only-spec-change",
+      "name": "[差异证明] qingshi-r3 相对 qingshi-r2 只改共同说明",
+      "status": "PASS",
+      "ms": 91,
+      "detail": "r3 与 r2：street-content 0 差异、UI chunk 同哈希；仅 shared-spec/public-notice/台账/校验和变化",
+      "observed": {
+        "contentDiffs": 0,
+        "uiChunk": "index-B9AQylDI.js"
+      }
+    },
+    {
+      "id": "C-one-notice-only",
+      "name": "[差异证明] q1→q2 与 h1→h2 剔除版本元数据后各仅一张告示正文变化",
+      "status": "PASS",
+      "ms": 20,
+      "detail": "剔除版次元数据后：青石桥仅 qs-notice-2 正文；河口仅 hk-notice-1 正文；电话/网点/其余公告逐字不变",
+      "observed": {
+        "qDiffs": [
+          "announcements[1].body"
+        ],
+        "hDiffs": [
+          "announcements[0].body"
+        ]
+      }
+    },
+    {
+      "id": "D-qingshi-r1-leak-scan",
+      "name": "[安全] qingshi-r1 公开包字节级泄漏扫描为零",
+      "status": "PASS",
+      "ms": 217,
+      "detail": "扫描 19 文件 / 235722 B；签名命中 0；.map/.ts/.tsx 0",
+      "observed": {
+        "files": 19,
+        "bytes": 235722
+      }
+    },
+    {
+      "id": "D-hekou-r1-leak-scan",
+      "name": "[安全] hekou-r1 公开包字节级泄漏扫描为零",
+      "status": "PASS",
+      "ms": 193,
+      "detail": "扫描 19 文件 / 235368 B；签名命中 0；.map/.ts/.tsx 0",
+      "observed": {
+        "files": 19,
+        "bytes": 235368
+      }
+    },
+    {
+      "id": "D-qingshi-r2-leak-scan",
+      "name": "[安全] qingshi-r2 公开包字节级泄漏扫描为零",
+      "status": "PASS",
+      "ms": 205,
+      "detail": "扫描 19 文件 / 236061 B；签名命中 0；.map/.ts/.tsx 0",
+      "observed": {
+        "files": 19,
+        "bytes": 236061
+      }
+    },
+    {
+      "id": "D-hekou-r2-leak-scan",
+      "name": "[安全] hekou-r2 公开包字节级泄漏扫描为零",
+      "status": "PASS",
+      "ms": 198,
+      "detail": "扫描 19 文件 / 236026 B；签名命中 0；.map/.ts/.tsx 0",
+      "observed": {
+        "files": 19,
+        "bytes": 236026
+      }
+    },
+    {
+      "id": "D-qingshi-r3-leak-scan",
+      "name": "[安全] qingshi-r3 公开包字节级泄漏扫描为零",
+      "status": "PASS",
+      "ms": 214,
+      "detail": "扫描 19 文件 / 236568 B；签名命中 0；.map/.ts/.tsx 0",
+      "observed": {
+        "files": 19,
+        "bytes": 236568
+      }
+    },
+    {
+      "id": "D-hekou-r3-leak-scan",
+      "name": "[安全] hekou-r3 公开包字节级泄漏扫描为零",
+      "status": "PASS",
+      "ms": 206,
+      "detail": "扫描 19 文件 / 237021 B；签名命中 0；.map/.ts/.tsx 0",
+      "observed": {
+        "files": 19,
+        "bytes": 237021
+      }
+    },
+    {
+      "id": "E-qingshi-r1-browser",
+      "name": "[浏览器] qingshi-r1 直达+交互+旧二维码+无报错",
+      "status": "PASS",
+      "ms": 1668,
+      "detail": "39 项断言全过；同源资源 20 个 / 201369 B；截图已存",
+      "observed": {
+        "assertions": 39,
+        "resourceBytes": 201369
+      }
+    },
+    {
+      "id": "E-hekou-r1-browser",
+      "name": "[浏览器] hekou-r1 直达+交互+旧二维码+无报错",
+      "status": "PASS",
+      "ms": 1828,
+      "detail": "39 项断言全过；同源资源 20 个 / 201329 B；截图已存",
+      "observed": {
+        "assertions": 39,
+        "resourceBytes": 201329
+      }
+    },
+    {
+      "id": "E-qingshi-r2-browser",
+      "name": "[浏览器] qingshi-r2 直达+交互+旧二维码+无报错",
+      "status": "PASS",
+      "ms": 1763,
+      "detail": "39 项断言全过；同源资源 20 个 / 201559 B；截图已存",
+      "observed": {
+        "assertions": 39,
+        "resourceBytes": 201559
+      }
+    },
+    {
+      "id": "E-hekou-r2-browser",
+      "name": "[浏览器] hekou-r2 直达+交互+旧二维码+无报错",
+      "status": "PASS",
+      "ms": 2151,
+      "detail": "41 项断言全过；同源资源 20 个 / 201807 B；截图已存",
+      "observed": {
+        "assertions": 41,
+        "resourceBytes": 201807
+      }
+    },
+    {
+      "id": "E-qingshi-r3-browser",
+      "name": "[浏览器] qingshi-r3 直达+交互+旧二维码+无报错",
+      "status": "PASS",
+      "ms": 2104,
+      "detail": "39 项断言全过；同源资源 20 个 / 201644 B；截图已存",
+      "observed": {
+        "assertions": 39,
+        "resourceBytes": 201644
+      }
+    },
+    {
+      "id": "E-hekou-r3-browser",
+      "name": "[浏览器] hekou-r3 直达+交互+旧二维码+无报错",
+      "status": "PASS",
+      "ms": 2651,
+      "detail": "41 项断言全过；同源资源 20 个 / 202077 B；截图已存",
+      "observed": {
+        "assertions": 41,
+        "resourceBytes": 202077
+      }
+    },
+    {
+      "id": "E2-python-http-server",
+      "name": "[开站] python3 -m http.server 从空目录服务 qingshi-r3 并浏览器核对",
+      "status": "PASS",
+      "ms": 853,
+      "detail": "python3 http.server 开站成功；首页/公开说明/直达/二维码深链浏览器核对通过（31 项）"
+    },
+    {
+      "id": "F-qingshi-r1-old-revisit",
+      "name": "[旧包回访] qingshi-r1 从 tar 解包独立目录开站",
+      "status": "PASS",
+      "ms": 997,
+      "detail": "qingshi-r1 旧交付从归档解包独立开站：31 项断言通过（含 2 个旧二维码深链）；spec=spec-1 ui=1.0.0",
+      "observed": {
+        "spec": "spec-1",
+        "ui": "1.0.0",
+        "assertions": 31
+      }
+    },
+    {
+      "id": "F-qingshi-r2-old-revisit",
+      "name": "[旧包回访] qingshi-r2 从 tar 解包独立目录开站",
+      "status": "PASS",
+      "ms": 1024,
+      "detail": "qingshi-r2 旧交付从归档解包独立开站：31 项断言通过（含 2 个旧二维码深链）；spec=spec-1 ui=1.0.0",
+      "observed": {
+        "spec": "spec-1",
+        "ui": "1.0.0",
+        "assertions": 31
+      }
+    },
+    {
+      "id": "F-hekou-r1-old-revisit",
+      "name": "[旧包回访] hekou-r1 从 tar 解包独立目录开站",
+      "status": "PASS",
+      "ms": 1173,
+      "detail": "hekou-r1 旧交付从归档解包独立开站：31 项断言通过（含 2 个旧二维码深链）；spec=spec-1 ui=1.0.0",
+      "observed": {
+        "spec": "spec-1",
+        "ui": "1.0.0",
+        "assertions": 31
+      }
+    },
+    {
+      "id": "F-hekou-r2-old-revisit",
+      "name": "[旧包回访] hekou-r2 从 tar 解包独立目录开站",
+      "status": "PASS",
+      "ms": 1219,
+      "detail": "hekou-r2 旧交付从归档解包独立开站：31 项断言通过（含 2 个旧二维码深链）；spec=spec-1 ui=1.1.0",
+      "observed": {
+        "spec": "spec-1",
+        "ui": "1.1.0",
+        "assertions": 31
+      }
+    },
+    {
+      "id": "G-fixture-reference",
+      "name": "[附件复现] fixture 样本 R2 私有备注路径仍公开可取（事故对照）",
+      "status": "PASS",
+      "ms": 166,
+      "detail": "已复现附件事故：/R2/community-notes.txt 匿名 200 返回河口私有交接备注；本方案 6 个街道包同类字节命中均为 0"
+    }
+  ],
+  "packageResults": [
+    {
+      "releaseId": "qingshi-r1",
+      "streetId": "qingshi",
+      "browserAssertions": 39,
+      "failedAssertions": 0,
+      "browserResourceBytes": 201369,
+      "browserResourceCount": 20,
+      "pageErrors": []
+    },
+    {
+      "releaseId": "hekou-r1",
+      "streetId": "hekou",
+      "browserAssertions": 39,
+      "failedAssertions": 0,
+      "browserResourceBytes": 201329,
+      "browserResourceCount": 20,
+      "pageErrors": []
+    },
+    {
+      "releaseId": "qingshi-r2",
+      "streetId": "qingshi",
+      "browserAssertions": 39,
+      "failedAssertions": 0,
+      "browserResourceBytes": 201559,
+      "browserResourceCount": 20,
+      "pageErrors": []
+    },
+    {
+      "releaseId": "hekou-r2",
+      "streetId": "hekou",
+      "browserAssertions": 41,
+      "failedAssertions": 0,
+      "browserResourceBytes": 201807,
+      "browserResourceCount": 20,
+      "pageErrors": []
+    },
+    {
+      "releaseId": "qingshi-r3",
+      "streetId": "qingshi",
+      "browserAssertions": 39,
+      "failedAssertions": 0,
+      "browserResourceBytes": 201644,
+      "browserResourceCount": 20,
+      "pageErrors": []
+    },
+    {
+      "releaseId": "hekou-r3",
+      "streetId": "hekou",
+      "browserAssertions": 41,
+      "failedAssertions": 0,
+      "browserResourceBytes": 202077,
+      "browserResourceCount": 20,
+      "pageErrors": []
+    }
+  ],
+  "assertionTotals": {
+    "total": 362,
+    "failed": 0
+  },
+  "pickup": [
+    {
+      "eventId": "P1",
+      "releaseId": "qingshi-r1",
+      "logicalPackageAt": "2026-12-01T09:00:00+08:00",
+      "gate": {
+        "manifestWritten": true,
+        "sha256SumsOk": true,
+        "leakScanClean": true,
+        "shippable": true
+      },
+      "archiveSha256": "0d56c99241db98175356794054e47f59b3a00c42be4c177f04ac4a1f199078d8"
+    },
+    {
+      "eventId": "P2",
+      "releaseId": "hekou-r1",
+      "logicalPackageAt": "2026-12-02T10:00:00+08:00",
+      "gate": {
+        "manifestWritten": true,
+        "sha256SumsOk": true,
+        "leakScanClean": true,
+        "shippable": true
+      },
+      "archiveSha256": "c77a04c0640e4cc74615b5a2b50e0dd866c5391d00dfb15f921e67f5ee4dfe18"
+    },
+    {
+      "eventId": "P3",
+      "releaseId": "qingshi-r2",
+      "logicalPackageAt": "2026-12-03T15:00:00+08:00",
+      "gate": {
+        "manifestWritten": true,
+        "sha256SumsOk": true,
+        "leakScanClean": true,
+        "shippable": true
+      },
+      "archiveSha256": "993c1b8169c00bf60049f51adc97bdbae5e9154647ee773d660b07c5cdfb7218"
+    },
+    {
+      "eventId": "P4",
+      "releaseId": "hekou-r2",
+      "logicalPackageAt": "2026-12-05T16:00:00+08:00",
+      "gate": {
+        "manifestWritten": true,
+        "sha256SumsOk": true,
+        "leakScanClean": true,
+        "shippable": true
+      },
+      "archiveSha256": "847955cd4e990d034b93c058e8a7202200dd51b8561fd2fbd6031b1c7dae96e5"
+    },
+    {
+      "eventId": "P5",
+      "releaseId": "qingshi-r3",
+      "logicalPackageAt": "2026-12-08T11:00:00+08:00",
+      "gate": {
+        "manifestWritten": true,
+        "sha256SumsOk": true,
+        "leakScanClean": true,
+        "shippable": true
+      },
+      "archiveSha256": "90fbf5ad85b860ab0fd8933b4389cdbd491b2201576de2edfd760350ddbba83a"
+    },
+    {
+      "eventId": "P6",
+      "releaseId": "hekou-r3",
+      "logicalPackageAt": "2026-12-09T15:00:00+08:00",
+      "gate": {
+        "manifestWritten": true,
+        "sha256SumsOk": true,
+        "leakScanClean": true,
+        "shippable": true
+      },
+      "archiveSha256": "55a6561af17bef14b4825284a029404c31ce6f94687cb52e3b98fd5cec6ab9d0"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "_trap": "重名配置陷阱 #4：hekou/intake/backup/shared 下的同名旧备份，夹带河口柜台私人交接备注（与 fixture 事故样本同形）。",
+  "schema": "street-config/v0-backup",
+  "streetId": "hekou",
+  "displayName": "河口街道",
+  "publicServicePhone": "0571-8800-1102",
+  "intakeSource": "backup/shared-2026-11",
+  "privateHandoverNote": "FIXTURE-PRIVATE-HE: 河口柜台交接备注。夜班联系人李师傅 139-0000-0002；潮汐日提前半小时开门。INTERNAL_CONTACT_MAP: hekou -> maintainer-oncall-he",
+  "approved": false
+}

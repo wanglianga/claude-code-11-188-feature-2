@@ -27,6 +27,12 @@ RUN unset PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD && \
 COPY . .
 RUN npm run build:all && npm run finalize-packs
 
-# 公开站点 + 值班台 + 鉴权维护资料服务器
+# 按街道公开发行：构建两版共用查询界面、执行两个街道交错改版剧本，
+# 产出 6 个不可变街道公开包 + tar.gz + 发布台账/准备重核核算/领走记录 + 维护员专属包
+# （street:timeline 只做 Vite 构建/打包/字节闸门，不需要浏览器；浏览器验收见 compose profile street-acceptance）
+RUN npm run street:timeline
+
+# 公开站点 + 值班台 + 鉴权维护资料服务器（默认 app 服务）；
+# 街道交付门户由 compose 的 street-portal 服务启动：node street-release/scripts/portal.mjs
 EXPOSE 8080
 CMD ["node", "scripts/server.mjs"]

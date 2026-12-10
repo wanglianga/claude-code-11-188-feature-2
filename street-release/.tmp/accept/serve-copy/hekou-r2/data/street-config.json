@@ -1,0 +1,13 @@
+{
+  "schema": "street-config/v1",
+  "streetId": "hekou",
+  "displayName": "河口街道",
+  "shortName": "河口",
+  "jurisdictionLabel": "河口街道辖区",
+  "publicServicePhone": "0571-8800-1102",
+  "qrBaseUrl": "https://catalog.example.gov.cn/streets/hekou",
+  "configApprovalId": "APR-H-CFG-1",
+  "approvedBy": "河口街道办事处",
+  "approvedAt": "2026-11-29T09:00:00+08:00",
+  "selectionRule": "发行流水线只按 materials.json 中登记且 approvals.json 已批准的本文件取件；intake 目录下同名 street-config.json（含错放的青石桥配置与旧备份）均不得选用。"
+}

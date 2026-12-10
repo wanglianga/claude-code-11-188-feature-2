@@ -1,0 +1,4 @@
+本目录为 青石桥街道 qingshi-r2 的网点二维码。
+每个二维码载荷为 https://catalog.example.gov.cn/streets/qingshi/qingshi-r2/#/store/<网点id>；
+在本发行包开站后，直接访问对应 #/store/<id> 深链即等于扫码到达该网点。
+二维码图片同时提供 SVG（印刷）与 PNG（排版），清单见 qr-manifest.json（含 SHA-256）。

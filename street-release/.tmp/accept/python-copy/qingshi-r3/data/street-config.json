@@ -1,0 +1,13 @@
+{
+  "schema": "street-config/v1",
+  "streetId": "qingshi",
+  "displayName": "青石桥街道",
+  "shortName": "青石桥",
+  "jurisdictionLabel": "青石桥街道辖区",
+  "publicServicePhone": "0571-8800-1103",
+  "qrBaseUrl": "https://catalog.example.gov.cn/streets/qingshi",
+  "configApprovalId": "APR-Q-CFG-1",
+  "approvedBy": "青石桥街道办事处",
+  "approvedAt": "2026-11-28T09:00:00+08:00",
+  "selectionRule": "发行流水线只按 materials.json 中登记且 approvals.json 已批准的本文件取件；intake 目录下同名 street-config.json 均为待核/过期/错放件，不得选用。"
+}

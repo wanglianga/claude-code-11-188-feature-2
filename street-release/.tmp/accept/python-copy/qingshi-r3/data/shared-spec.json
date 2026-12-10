@@ -1,0 +1,13 @@
+{
+  "specId": "hours-format",
+  "version": "2.0.0",
+  "revision": "spec-2",
+  "displayVersion": "v2",
+  "title": "维修网点营业格式说明（两街道共同发布）",
+  "approvalId": "APR-SPEC-2",
+  "approvedBy": "网点目录联合发布组",
+  "approvedAt": "2026-12-08T10:00:00+08:00",
+  "formatRule": "营业时间统一写法：工作日写作「周一至周五 HH:MM–HH:MM」；休息日明确写作「周六、周日 休」或「周六至周日 HH:MM–HH:MM」；时段连接符统一使用 en dash「–」；公告引用的时段必须与本街道网点登记数据一致。",
+  "publicNotice": "营业时间以该发行版所附《营业格式说明》v2 为准：新增周末时段写法，连接符统一为「–」。",
+  "example": "周一至周五 09:00–17:00；周六、周日 休"
+}

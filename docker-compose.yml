@@ -38,3 +38,28 @@ services:
     environment:
       VERIFY_PORT: "8137"
     command: ["npm", "run", "verify"]
+
+  # 按街道公开发行交付门户：浏览两个街道的全部不可变发行包、台账、核算与验收报告，
+  # 并可直接从门户打开任一街道包站点（/packages/<street>/<release>/）或下载 tar.gz。
+  street-portal:
+    image: repair-directory:1.0.0
+    build:
+      context: .
+    container_name: repair-directory-street-portal
+    ports:
+      - "8090:8090"
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "8090"
+    restart: unless-stopped
+    command: ["node", "street-release/scripts/portal.mjs", "8090"]
+
+  # 可选：容器内对 6 个街道包跑完整发布验收（真实 Chromium：字节/还原/直达/交互/旧二维码/泄漏）
+  street-acceptance:
+    image: repair-directory:1.0.0
+    build:
+      context: .
+    profiles: ["street-acceptance"]
+    environment:
+      PLAYWRIGHT_BROWSERS_PATH: "/ms-playwright"
+    command: ["npm", "run", "street:accept"]

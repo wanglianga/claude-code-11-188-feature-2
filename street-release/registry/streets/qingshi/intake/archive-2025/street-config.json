@@ -1,0 +1,10 @@
+{
+  "_trap": "重名配置陷阱 #2：archive-2025 目录下又一个同名 street-config.json，内容是更早的合并前配置。",
+  "schema": "street-config/v0-archive",
+  "streetId": "qingshi-old",
+  "displayName": "青石桥片区（2025 合并前）",
+  "publicServicePhone": "0571-8800-0099",
+  "intakeSource": "archive-2025",
+  "unapprovedRemark": "DUPNAME_TRAP_ARCHIVE: 合并前旧配置，禁止用于 2026 年发行",
+  "approved": false
+}

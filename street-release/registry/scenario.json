@@ -1,0 +1,96 @@
+{
+  "schema": "street-release-scenario/v1",
+  "description": "两个街道交错改版的发包剧本。事件时间为剧本逻辑时间（用于核算审批到达→发包→可领走的先后）；实际构建时间由流水线写入台账 builtAt。每个发包事件显式钉住具体共用材料版次与辖区材料版次；包一旦生成即为不可变版本目录，后续任何审批都不会改写旧包。",
+  "events": [
+    {
+      "seq": 1,
+      "eventId": "P1",
+      "at": "2026-12-01T09:00:00+08:00",
+      "type": "package",
+      "streetId": "qingshi",
+      "releaseId": "qingshi-r1",
+      "trigger": "月度静态资料首次按街道交付：青石桥包",
+      "pins": {
+        "shared-ui": "1.0.0",
+        "shared-spec": "spec-1",
+        "street-config": "cfg-1",
+        "street-content": "q1"
+      }
+    },
+    {
+      "seq": 2,
+      "eventId": "P2",
+      "at": "2026-12-02T10:00:00+08:00",
+      "type": "package",
+      "streetId": "hekou",
+      "releaseId": "hekou-r1",
+      "trigger": "月度静态资料首次按街道交付：河口包（与青石桥共用同一界面/说明版次）",
+      "pins": {
+        "shared-ui": "1.0.0",
+        "shared-spec": "spec-1",
+        "street-config": "cfg-1",
+        "street-content": "h1"
+      }
+    },
+    {
+      "seq": 3,
+      "eventId": "P3",
+      "at": "2026-12-03T15:00:00+08:00",
+      "type": "package",
+      "streetId": "qingshi",
+      "releaseId": "qingshi-r2",
+      "trigger": "青石桥仅改一张告示（q2）后重新发包；共用界面与说明版次不变，复用已准备产物",
+      "pins": {
+        "shared-ui": "1.0.0",
+        "shared-spec": "spec-1",
+        "street-config": "cfg-1",
+        "street-content": "q2"
+      }
+    },
+    {
+      "seq": 4,
+      "eventId": "P4",
+      "at": "2026-12-05T16:00:00+08:00",
+      "type": "package",
+      "streetId": "hekou",
+      "releaseId": "hekou-r2",
+      "trigger": "公用查询界面 v1.1.0 审批到达后，河口先采用新界面发包；不等待青石桥是否采用",
+      "pins": {
+        "shared-ui": "1.1.0",
+        "shared-spec": "spec-1",
+        "street-config": "cfg-1",
+        "street-content": "h1"
+      }
+    },
+    {
+      "seq": 5,
+      "eventId": "P5",
+      "at": "2026-12-08T11:00:00+08:00",
+      "type": "package",
+      "streetId": "qingshi",
+      "releaseId": "qingshi-r3",
+      "trigger": "只改共同发布的营业格式说明（spec-2）后青石桥重新发包：辖区内容仍是 q2、界面仍钉 1.0.0；与 qingshi-r2 相比仅共同说明及其台账/校验和变化",
+      "pins": {
+        "shared-ui": "1.0.0",
+        "shared-spec": "spec-2",
+        "street-config": "cfg-1",
+        "street-content": "q2"
+      }
+    },
+    {
+      "seq": 6,
+      "eventId": "P6",
+      "at": "2026-12-09T15:00:00+08:00",
+      "type": "package",
+      "streetId": "hekou",
+      "releaseId": "hekou-r3",
+      "trigger": "河口重建：仅改一张告示（h2）并采用 spec-2；重建发生时河口 r1/r2 与青石桥全部旧包必须仍可独立还原回访",
+      "pins": {
+        "shared-ui": "1.1.0",
+        "shared-spec": "spec-2",
+        "street-config": "cfg-1",
+        "street-content": "h2"
+      }
+    }
+  ]
+}

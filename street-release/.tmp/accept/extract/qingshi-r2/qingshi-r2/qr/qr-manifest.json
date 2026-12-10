@@ -1,0 +1,40 @@
+{
+  "schema": "street-qr-manifest/v1",
+  "streetId": "qingshi",
+  "releaseId": "qingshi-r2",
+  "qrBaseUrl": "https://catalog.example.gov.cn/streets/qingshi",
+  "generatedAt": "2026-12-10T20:50:01.993Z",
+  "note": "载荷哈希段 #/store/<outletId> 由包内查询界面直接处理；旧二维码随该不可变发行包永久保留。",
+  "items": [
+    {
+      "outletId": "qingshi",
+      "outletName": "青石桥维修网点",
+      "payload": "https://catalog.example.gov.cn/streets/qingshi/qingshi-r2/#/store/qingshi",
+      "svg": {
+        "path": "qr/qr-qingshi.svg",
+        "bytes": 2418,
+        "sha256": "400afd123ae700c36e832e7d36baab1f1026e15edb2b1c409320a89b04bc6845"
+      },
+      "png": {
+        "path": "qr/qr-qingshi.png",
+        "bytes": 5090,
+        "sha256": "d37d3013d72877714e764713982a34e83fc360968b3b9e0c64b075797fde3c7b"
+      }
+    },
+    {
+      "outletId": "qingshi-south",
+      "outletName": "青石桥南维修网点",
+      "payload": "https://catalog.example.gov.cn/streets/qingshi/qingshi-r2/#/store/qingshi-south",
+      "svg": {
+        "path": "qr/qr-qingshi-south.svg",
+        "bytes": 2406,
+        "sha256": "1d648825ebade398bbae2e8061f812fe8a212f7914575a0317ebccc437dcf6db"
+      },
+      "png": {
+        "path": "qr/qr-qingshi-south.png",
+        "bytes": 5136,
+        "sha256": "ef291458da77b9adf951485cac462b3b5c915df3b88596736156d95689599081"
+      }
+    }
+  ]
+}

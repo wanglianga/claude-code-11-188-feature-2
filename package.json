@@ -24,7 +24,11 @@
     "shift-drill": "node scripts/shift-drill.mjs",
     "finalize-packs": "node scripts/finalize-packs.mjs",
     "verify": "node scripts/verify-all.mjs",
-    "serve:pack": "node scripts/serve-pack.mjs"
+    "serve:pack": "node scripts/serve-pack.mjs",
+    "street:timeline": "node street-release/scripts/timeline.mjs",
+    "street:accept": "node street-release/scripts/accept.mjs",
+    "street:all": "node street-release/scripts/timeline.mjs && node street-release/scripts/accept.mjs",
+    "street:portal": "node street-release/scripts/portal.mjs"
   },
   "dependencies": {
     "qrcode": "1.5.4",
